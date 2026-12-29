@@ -1,0 +1,9 @@
+paths per player: [5, 6, 5] profiles: 150
+optimum: 999999
+cheapest equilibrium: 1576257
+number of equilibria: 1
+  path: [(0, 2)]
+  path: [(1, 3), (3, 5)]
+  path: [(0, 4)]
+price of stability: 525419/333333
+exceeds 1769/1126: True  exceeds 1451/922: True
